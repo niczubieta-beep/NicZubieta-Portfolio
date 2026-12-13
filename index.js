@@ -3,14 +3,15 @@ const themeToggleImg = document.getElementById("theme-toggle-img");
 const themeToggle = document.querySelector(".theme-toggle");
 const sectionHeaders = document.getElementsByTagName("h2");
 const projectHeaders = document.getElementsByTagName("h3");
-const computerLink = document.getElementById("computer-link");
-const spartanTouchdownImage = document.getElementById("spartan-touchdown");
-const jbbnsImage = document.getElementById("jbbns_logo");
+const computerLink = document.getElementsByClassName("computer-link");
+const pictureOfNic = document.getElementsByClassName("picture_of_nic")[0];
+const navBarCollection = Array.from(document.getElementsByTagName("nav"));
+const footer = document.querySelector("footer");
+const projectImages = document.getElementsByClassName("project-image");
 
 const aboutSection = document.querySelector("#about");
 const projectsSection = document.querySelector("#projects");
 const hobbiesSection = document.querySelector("#hobbies");
-
 
 navBarCollection.push(pictureOfNic);
 
