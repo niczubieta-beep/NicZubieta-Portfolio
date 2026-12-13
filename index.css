@@ -20,8 +20,8 @@
 }
 
 @font-face {
-    font-family: "kinesthetia";
-    src: url("fonts/KinesthesiaSemibold-pgX11.otf");
+    font-family: "Manrope";
+    src: url("fonts/Manrope-VariableFont_wght.ttf");
 }
 
 html {
@@ -114,7 +114,7 @@ main {
 h1 {
     grid-row: 1;
     grid-column: 1 / -1;
-    font-family: "kinesthetia", monospace;
+    font-family: "Manrope", monospace;
     font-size: clamp(1.5rem, 3vw, 2.5rem);
     text-align: center; 
 }
@@ -126,7 +126,7 @@ h1 {
 
 #projects h2, #hobbies h2, #about h2 {
     background-color: var(--baby-blue-ice);
-    display: block;
+    display: inline-block;
     text-align: center;
     width: fit-content;
 
@@ -136,29 +136,32 @@ h1 {
     padding-right: clamp(12px, 2vw, 30px);
     border-radius: 30px;
     font-size: clamp(1.5rem, 2.5vw, 2.1875rem);
+    font-family: "GuberaMonoDemoRegular", monospace;
+    font-weight: 100;
+}
+
+h3 {
+    display: block;
+    font-size: clamp(1.125rem, 1.8vw, 1.5625rem);
+    font-weight: 100;
+    max-width: 100%;
+    text-align: left;
+    margin: 10px auto;
+    font-family: "GuberaMonoDemoRegular", monospace;
 }
 
 
 #projects p, #hobbies p, #about p {
     text-indent: clamp(1rem, 3vw, 2.5rem);
     font-size: clamp(1rem, 1.3vw, 1.875rem);
-    font-family: "kinesthetia", monospace;
+    font-family: "Manrope", monospace;
 
-}
-
-h3 {
-    background-color: var(--dusty-mauve);
-    display: block;
-    font-size: clamp(1.125rem, 1.8vw, 1.5625rem);
-    max-width: 100%;
-    text-align: left;
-    margin: 10px auto;
 }
 
 
 #hobbies a {
     color: black;
-    font-family: "martin-gaming";
+    font-family: "Manrope";
     font-size: clamp(1.5rem, 2.5vw, 2.5rem);
     margin-top: 25px;
     margin-bottom: 40px;
@@ -196,10 +199,14 @@ h3 {
     border-color: black;
     border-width: 0.5rem;
     border-style: solid;
+
+    position: relative;
+    transition: transform 0.25s ease-out;
 }
 
 .project-image:hover {
-    width: min(20rem, 100%);
+    transform: scale(1.5);
+    z-index:10;
 }
 
 
@@ -218,7 +225,7 @@ h3 {
 }
 
 address {
-    font-family: "kinesthetia", monospace;
+    font-family: "Manrope", monospace;
     font-size: 20px;
     font-style: italic;
 }
@@ -244,7 +251,7 @@ address {
 @media (min-width: 600px)
 {
     main {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
+        grid-template-columns: minmax(0, 1fr);
     }
 
     nav ul{
@@ -254,21 +261,6 @@ address {
 
     h2 {
         margin: 0 auto;
-    }
-    #about, #projects, #hobbies {
-        grid-row: 2;
-    }
-
-    #about {
-        grid-column: 1;
-    }
-
-    #projects {
-        grid-column: 2;
-    }
-
-    #hobbies {
-        grid-column: 3;
     }
 
     .projects-list {
