@@ -1,0 +1,160 @@
+.navbar {
+    background-color: var(--msu-gown-green);
+    min-width: 100%;
+    display: flex;
+    align-items: center;
+    padding: 0px;
+    margin: 0 auto;
+    list-style-type: none;
+    justify-content: center;
+    position: relative;
+}
+
+.navbar-list {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    background-color: var(--msu-gown-green);
+    margin: 0;
+    padding: 10px 0;
+    z-index: 1000;
+    list-style: none;
+}
+
+.navbar-item {
+    margin: 0 45px;
+    font-size: 45px;
+    text-align: center;
+} 
+
+.navbar-link {
+    font-family: "GuberaMonoDemoRegular";
+    color: black;
+}
+
+.navbar-link:visited {
+    color: black;
+}
+
+.navbar-link:hover {
+    color: white;
+}
+
+.navbar-button {
+    background-color: var(--msu-gown-green);
+    cursor: pointer;
+}
+
+.navbar-button-img {
+    width: 2rem;
+    height: 2rem;
+    object-fit: contain;
+}
+
+/* AI Was Used to Position the Theme Toggle Button at the End of the Navbar */
+.navbar-buttons {
+    /* position: absolute; */
+    /* right: 0; */
+    display: flex;
+    margin-left: auto;
+}
+
+.navbar-button {
+    background-color: var(--msu-gown-green);
+    cursor: pointer;
+}
+
+.navbar-button-img{
+    width: 2rem;
+    height: 2rem;
+    object-fit: contain;
+
+}
+
+.menu-dialog {
+    border: none;
+    padding: 20px;
+    background-color: var(--msu-gown-green);
+    color: black;
+    border: 1px solid black;
+    border-radius: 10px;
+}
+
+.menu-dialog-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.menu-dialog-item {
+    margin: 10px 0;
+    font-family: "GuberaMonoDemoRegular";
+    font-size: 20px;
+    text-decoration: underline;
+}
+
+.menu-dialog-link {
+    color: black;
+}
+
+.menu-dialog-link:hover {
+    color: white;
+}
+
+#mobile-menu-close {
+    background-color: var(--msu-gown-green);
+    border: 1px solid black;
+    border-radius: 10px;
+    color: black;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-family: "GuberaMonoDemoRegular";
+}
+
+#mobile-menu-close:hover {
+    color: white;
+}
+
+.menu-dialog-button {
+    background-color: var(--msu-gown-green);
+    border: 1px solid black;
+    border-radius: 10px;
+    color: black;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+.menu-dialog-button:hover {
+    color: white;
+}
+
+@media (min-width: 600px)
+{
+    .navbar-list {
+        display: flex;
+        position: static;
+        flex-direction: row;
+        background: none;
+        padding: 0;
+    }
+
+    #mobile-menu-toggle {
+        display: none;
+    }
+    .navbar-buttons {
+        position: absolute;
+        right: 0;
+    }
+}
+
+@media (min-width: 1000px)
+{
+
+}
+
+@media (min-width: 1400px)
+{
+}

@@ -11,57 +11,30 @@
 
 @font-face {
     font-family: "GuberaMonoDemoRegular";
-    src: url("fonts/GuberaMonoDemoRegular-MA6Vv.ttf");
+    src: url("/fonts/GuberaMonoDemoRegular-MA6Vv.ttf");
 }
 
 @font-face{
     font-family: "martin-gaming";
-    src: url("fonts/MartinGaming-yYlo2.ttf");
+    src: url("/fonts/MartinGaming-yYlo2.ttf");
 }
 
 @font-face {
     font-family: "Manrope";
-    src: url("fonts/Manrope-VariableFont_wght.ttf");
+    src: url("/fonts/Manrope-VariableFont_wght.ttf");
 }
 
 html {
     background-color: var(--beige);
 }
 
-nav {
-
-    margin: auto;
-    background-color: var(--msu-gown-green);
-    width: 85vw;
-    border-radius: 30px;
-}
-
-nav ul {
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
     display: flex;
     flex-direction: column;
-    align-items: center;
-
-    padding: 0px;
-    margin: 0 auto;
-    list-style-type: none;
 }
-
-nav ul li{
-    display: inline-block;
-    margin: 0 45px;
-    font-size: 45px;
-    text-align: center;
-} 
-
-nav a {
-    font-family: "GuberaMonoDemoRegular";
-    color: black;
-}
-
-nav a:hover {
-    color: white;
-}
-
 
 /* 
 I used copilot to fix a problem where the hobbies columns wouldn't resize correctly, and it would either overlap or push the other sections off screen. 
@@ -78,19 +51,16 @@ The three columns should take up the entire main box. When the screen is wider t
 
     Updated index.css: below 600px, the sections stack in one column. Above 601px, About, Projects, and Hobbies each occupy an equal-width column across the main box, and the project cards sit side by side. The grid and cards can shrink without pushing each other off screen, and long words only break when necessary.
 */
+
 main {
     display: grid;
     grid-template-columns: minmax(0, 1fr);
     gap: clamp(1rem, 2vw, 2rem);
 
-    border-radius: 30px;
-    border-color: var(--gunmetal);
-    border-width: 10px;
-    border-style: solid;
-
     margin-top: 20px;
     padding: clamp(12px, 2vw, 20px);
     margin-bottom: 20px;
+    flex: 1;
 
 }
 
@@ -121,7 +91,7 @@ h1 {
 
 #about, #projects, #hobbies {
     min-width: 0;
-    overflow-wrap: break-word; /* This was also a result of copilot fixing the hobbies section. issue*/
+    overflow-wrap: break-word; /* This was also a result of copilot fixing the hobbies section issue*/
 }
 
 h2 {
@@ -157,7 +127,6 @@ h3 {
     font-family: "Manrope", monospace;
 
 }
-
 
 .computer-link {
     color: black;
@@ -205,42 +174,8 @@ h3 {
 }
 
 .project-image:hover {
-    transform: scale(1.5);
+    transform: scale(1.25);
     z-index:10;
-}
-
-
-#contact {
-    text-align: center;
-    margin: 0px;
-}
-
-#contact h2{
-  border-radius: 30px;
-  border-color: var(--gunmetal);
-  border-width: 5px;
-  border-style: solid;
-  display: inline-block;
-  width: 220px;
-}
-
-address {
-    font-family: "Manrope", monospace;
-    font-size: 20px;
-    font-style: italic;
-}
-
-
-.theme-toggle {
-    background-color: var(--msu-gown-green);
-    border-radius: 50%;
-    cursor: pointer;
-}
-
-.theme-toggle img {
-    width: 2rem;
-    height: 2rem;
-    object-fit: contain;
 }
 
 .dark-mode {
@@ -277,7 +212,7 @@ address {
         grid-template-columns: minmax(0, 1fr);
     }
 
-    nav ul{
+    .navbar-list {
         flex-direction: row;
         justify-content: center;
     }
@@ -293,10 +228,6 @@ address {
     h3 {
         margin: 2.5rem auto;
         justify-self: center;
-    }
-
-    main {
-        border-width: 5px;
     }
 
 }

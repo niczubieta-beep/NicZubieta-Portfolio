@@ -1,0 +1,64 @@
+:root {
+    --msu-gown-green: #348E6D;
+    --beige: #FFFFE8;
+    --gunmetal: #343E3D;
+    --dusty-mauve: #93748A;
+    --baby-blue-ice: #A3BCF9;
+    --ivory: #F2F5EA;
+    --lavender: #D8D8F6;
+    --amethyst: #B18FCF;
+}
+
+@font-face {
+    font-family: "GuberaMonoDemoRegular";
+    src: url("/fonts/GuberaMonoDemoRegular-MA6Vv.ttf");
+}
+
+@font-face{
+    font-family: "martin-gaming";
+    src: url("/fonts/MartinGaming-yYlo2.ttf");
+}
+
+@font-face {
+    font-family: "Manrope";
+    src: url("/fonts/Manrope-VariableFont_wght.ttf");
+}
+
+html {
+    background-color: var(--beige);
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+
+}
+
+
+.dark-mode {
+    background-color: var(--gunmetal);
+    color: var(--ivory);
+}
+
+
+@media (min-width: 600px)
+{
+
+
+}
+
+@media (min-width: 1000px){
+
+}
+
+@media (min-width: 1400px){
+
+
+}

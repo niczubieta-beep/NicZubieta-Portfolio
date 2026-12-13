@@ -1,0 +1,52 @@
+:root {
+    --msu-gown-green: #348E6D;
+    --beige: #FFFFE8;
+    --gunmetal: #343E3D;
+    --dusty-mauve: #93748A;
+    --baby-blue-ice: #A3BCF9;
+    --ivory: #F2F5EA;
+    --lavender: #D8D8F6;
+    --amethyst: #B18FCF;
+}
+
+@font-face {
+    font-family: "Manrope";
+    src: url("/fonts/Manrope-VariableFont_wght.ttf");
+}
+
+.footer {
+    background-color: var(--msu-gown-green);
+    margin: 0px;
+    padding: 0px;
+    flex-direction: column;
+    display: flex;
+}
+
+.contact-info {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    flex-wrap: wrap;
+}
+
+#contact {
+    text-align: center;
+    margin: 0px;
+}
+
+#contact h2{
+  width: 220px;
+  background-color: transparent;
+  text-decoration: underline;
+
+  margin: 0 auto;
+  text-align: center;
+}
+
+address {
+    font-family: "Manrope", monospace;
+    font-size: 20px;
+    font-style: italic;
+}
