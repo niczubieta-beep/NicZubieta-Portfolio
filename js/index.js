@@ -5,12 +5,6 @@ const hobbiesSection = document.querySelector("#hobbies");
 
 const scrollReveal = ScrollReveal();
 
-scrollReveal.reveal(navBarCollection, {
-	distance: "80%",
-	duration: 1000,
-	origin: "top",
-});
-
 scrollReveal.reveal(aboutSection, {
 	distance: "80%",
 	duration: 1000,

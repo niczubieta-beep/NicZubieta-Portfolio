@@ -10,6 +10,11 @@
 }
 
 @font-face {
+    font-family: "GuberaMonoDemoRegular";
+    src: url("/fonts/GuberaMonoDemoRegular-MA6Vv.ttf");
+}
+
+@font-face {
     font-family: "Manrope";
     src: url("/fonts/Manrope-VariableFont_wght.ttf");
 }
@@ -40,6 +45,9 @@
   width: 220px;
   background-color: transparent;
   text-decoration: underline;
+  font-size: clamp(2rem, 2.5vw, 3rem);
+  font-family: "GuberaMonoDemoRegular", monospace;
+  font-weight: 100;
 
   margin: 0 auto;
   text-align: center;
