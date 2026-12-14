@@ -1,7 +1,7 @@
 const themeToggleImg = document.getElementById("theme-toggle-img");
 const themeToggle = document.getElementById("theme-toggle");
 const sectionHeaders = document.getElementsByTagName("h2");
-const projectHeaders = document.getElementsByTagName("h3");
+const projectLinks = document.getElementsByClassName("project-link");
 const computerLink = document.getElementsByClassName("computer-link")[0];
 const mobileMenuDialog = document.getElementById("mobile-menu-dialog");
 const mobileMenuToggle = document.getElementById("mobile-menu-toggle");
@@ -28,9 +28,10 @@ themeToggle.addEventListener("click", () => {
         }
     }
 
-    if (projectHeaders.length > 0) {
-        for (const projectHeader of projectHeaders) {
-            projectHeader.classList.toggle("project-dark-mode");
+    if (projectLinks.length > 0) {
+        for (const projectLink of projectLinks) {
+            projectLink.classList.toggle("project-link-dark-mode");
+            projectLink.parentElement.classList.toggle("project-link-dark-mode:hover");
         }
     }
 

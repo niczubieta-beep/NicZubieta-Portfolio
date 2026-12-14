@@ -7,6 +7,7 @@
     --ivory: #F2F5EA;
     --lavender: #D8D8F6;
     --amethyst: #B18FCF;
+    --beige: #FDFFFC;
 }
 
 @font-face {
@@ -91,7 +92,17 @@ h1 {
 
 #about, #projects, #hobbies {
     min-width: 0;
-    overflow-wrap: break-word; /* This was also a result of copilot fixing the hobbies section issue*/
+    overflow-wrap: break-word; /* This was also a result of copilot fixing the hobbies section issue */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#about p, #hobbies p {
+    min-width: 0;
+    overflow-wrap: break-word;
+    font-family: "Manrope", monospace;
+    font-size: clamp(1rem, 1.3vw, 1.875rem);
 }
 
 h2 {
@@ -99,15 +110,21 @@ h2 {
     display: inline-block;
     text-align: center;
     width: fit-content;
+    align-self: center;
 
-    max-width: 100%;
+    width: 45%;
+    min-width: max-content;
     box-sizing: border-box;
     padding-left: clamp(12px, 2vw, 30px);
     padding-right: clamp(12px, 2vw, 30px);
     border-radius: 30px;
-    font-size: clamp(1.5rem, 2.5vw, 2.1875rem);
+    font-size: clamp(2rem, 2.5vw, 3rem);
     font-family: "GuberaMonoDemoRegular", monospace;
     font-weight: 100;
+
+    margin-top: 20px;
+    margin-bottom: 20px;
+
 }
 
 h3 {
@@ -117,20 +134,12 @@ h3 {
     max-width: 100%;
     text-align: left;
     margin: 10px auto;
-    font-family: "GuberaMonoDemoRegular", monospace;
-}
-
-
-#projects p, #hobbies p, #about p {
-    text-indent: clamp(1rem, 3vw, 2.5rem);
-    font-size: clamp(1rem, 1.3vw, 1.875rem);
-    font-family: "Manrope", monospace;
-
+    font-family: "GuberaMonoDemoRegular";
 }
 
 .computer-link {
     color: black;
-    font-family: "Manrope";
+    font-family: "GuberaMonoDemoRegular"e;
     font-size: clamp(1.5rem, 2.5vw, 2.5rem);
     margin-top: 25px;
     margin-bottom: 40px;
@@ -143,6 +152,7 @@ h3 {
     display: flex;
     flex-direction: column;
     gap: 1rem;
+    position: relative;
 }
 
 #projects article {
@@ -152,8 +162,22 @@ h3 {
     overflow-wrap: break-word;
 }
 
-#projects p {
-    text-align: left;
+.project-link {
+    display: block;
+    text-align: center;
+    margin-top: 10px;
+    font-family: "Manrope", monospace;
+    font-size: clamp(1rem, 1.3vw, 1.875rem);
+    color: black;
+    font-weight: 600;
+}
+
+.project-link-dark-mode {
+    color: white;
+}
+
+.project-link-dark-mode:hover {
+    color: black;
 }
 
 .project-image {
@@ -165,14 +189,11 @@ h3 {
     aspect-ratio: 1;
     object-fit: cover;
     box-sizing: border-box;
-    border-color: black;
-    border-width: 0.5rem;
-    border-style: solid;
-
-    position: relative;
     transition: transform 0.25s ease-out;
+    border-radius: 10%;
+    border-style: solid;
+    border-width: 0.5vw;
 }
-
 .project-image:hover {
     transform: scale(1.25);
     z-index:10;
@@ -205,7 +226,6 @@ h3 {
     background-color: var(--ivory);
 }
 
-
 @media (min-width: 600px)
 {
     main {
@@ -215,10 +235,6 @@ h3 {
     .navbar-list {
         flex-direction: row;
         justify-content: center;
-    }
-
-    h2 {
-        margin: 0 auto;
     }
 
     .projects-list {

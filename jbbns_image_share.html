@@ -13,7 +13,8 @@
 	<header>
 
 		<nav class = "navbar">
-			<ul class = "navbar-list" id="menu-panel">
+			<ul class = "navbar-list">
+					<li class = "navbar-item"><a href="/index.html" class = "navbar-link">Home</a></li>
 					<li class = "navbar-item"><a href="/index.html#projects" class = "navbar-link">Projects</a></li>
 					<li class = "navbar-item"><a href="/index.html#contact" class = "navbar-link">Contact</a></li>
 					<li class = "navbar-item"><a href="/index.html#about" class = "navbar-link">About</a></li>
@@ -43,10 +44,21 @@
 	</header>
 
 	<main>
-		<h1>JBBNS Image Share</h1>
-			<p>
-				An image storage website with Google OAuth integration. All backend was done using python and was hosted using Microsoft Azure. The website had a SQLite database that was used to associate images with user accounts. This project was completed with a team of two other people and took roughly a month. I was still getting my feet wet when I was developing this website, and one of my classes had taught me how to handle endpoints in python with python's integration of SQLite, so those were the tools I used.
+		<h1 class = "jbbns-title">JBBNS Image Share</h1>
+			<p class = "jbbns-description">
+				JBBNS Image Share was an image storage platform designed by five students, myself included. It was created for the final project in MI-361, which had a goal of building a website, creating a security policy, and then deploying it using a cloud service.
 			</p>
+
+			<p class = "jbbns-description">
+				The project was divided up into four sections: developing the backend, developing the frontend, creating the security policy, and deploying the website using a cloud service. I was responsible for developing the backend services, along with making sure that it successfully deployed to Azure, which was our chosen cloud provider. I chose Flask as our backend framework, and SQLite as our database solution due to familiarity and ease of use. Initially I created three endpoints: create account, login, and upload. In order to implement stronger security, we implemented Google's OAuth login. We were previously using SHA-256 for password hashing, but moved to rely on Google's tokens with RS256, and then our website signing its own session tokens with HS256.
+			</p>
+
+			<p class = "jbbns-description">
+				The database was made up of two simple tables, Users, and Pictures. The session tokens were how we associated emails with accounts, and the pictures table had a foreign key that referenced that email.
+			</p>
+
+    		<img src="/images/jbbns_login.png" alt="JBBNS Image Share" class="jbbns-image">
+			<img src="/images/JBBNS_main_screen.png" alt="JBBNS Image Share" class="jbbns-image">
 	</main>
 	<footer class="footer">
 		<section id="contact">

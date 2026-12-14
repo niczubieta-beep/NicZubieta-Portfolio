@@ -13,7 +13,8 @@
 	<header>
 
 		<nav class = "navbar">
-			<ul class = "navbar-list" id="menu-panel">
+			<ul class = "navbar-list">
+					<li class = "navbar-item"><a href="/index.html" class = "navbar-link">Home</a></li>
 					<li class = "navbar-item"><a href="/index.html#projects" class = "navbar-link">Projects</a></li>
 					<li class = "navbar-item"><a href="/index.html#contact" class = "navbar-link">Contact</a></li>
 					<li class = "navbar-item"><a href="/index.html#about" class = "navbar-link">About</a></li>
@@ -43,6 +44,19 @@
 	</header>
 
 	<main>
+		<h1 class = "wireless-controller-title"> MSU Data Center Wireless Controller Migration</h1>
+
+		<div class = "wireless-controller-descriptions">
+			<p class = "wireless-controller-description"> In April of 2026, I was hired at Michigan State, under the IT NetOps department. During the summer there are always large scale projects going on, and the university takes advantage of the hours being more flexible. This stops possible infrastructure downtime tfrom affecting fall or spring semester's schedule. After onboarding, I was placed into the data center service area, where I configured infrastructure with protocols such as VXLAN, GRE, and EVPN.</p>
+
+			<p class = "wireless-controller-description"> During a routine walkthrough of MSU's Computer Center Data Center, my manager and I noticed a HP ProCurve Switch with a faulty power supply. This model was out of warranty, and it would likely cost more money to find and buy a new power supply than to migrate its connections.</p>
+
+			<p class = "wireless-controller-description"> Over two weeks of planning, the switches configuration was moved from the HPE Pro Vision OS syntax to the updated JunOS syntax. The existing connections were moved to a neighboring controller that had available ports, as well as structured copper to route them. Once the ports had the correct VLANs, speed, and duplex, the interfaces came online. </p>
+		</div>
+
+
+		<img src = "images/wireless_controller_rack.jpeg" alt="wireless-controller-rack" class = "wireless-controller-image">
+
 	</main>
     
 	<footer class="footer">

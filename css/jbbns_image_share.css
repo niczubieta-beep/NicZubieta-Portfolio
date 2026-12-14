@@ -38,7 +38,29 @@ body {
 
 main {
     flex: 1;
+    font-family: "Manrope";
+    box-sizing: border-box;
 
+}
+
+.jbbns-title {
+    text-align: center;
+    margin: 20px 0;
+    font-size: clamp(2rem, 4vw, 3rem);
+}
+
+.jbbns-description {
+    margin-top: 3vh;
+    margin-left: 1vw;
+    margin-right: 1vw;
+    font-size: clamp(1rem, 2vw, 1.5rem);
+}
+
+.jbbns-image {
+    display: block;
+    max-width: 80%;
+    height: auto;
+    margin: 0 auto;
 }
 
 
