@@ -7,7 +7,6 @@
     --ivory: #F2F5EA;
     --lavender: #D8D8F6;
     --amethyst: #B18FCF;
-    --beige: #FDFFFC;
 }
 
 @font-face {
@@ -31,7 +30,6 @@ html {
 
 body {
     margin: 0;
-    padding: 0;
     min-height: 100vh;
     display: flex;
     flex-direction: column;
@@ -100,19 +98,16 @@ h1 {
 
 #about p, #hobbies p {
     min-width: 0;
-    overflow-wrap: break-word;
     font-family: "Manrope", monospace;
     font-size: clamp(1rem, 1.3vw, 1.875rem);
 }
 
 h2 {
     background-color: var(--baby-blue-ice);
-    display: inline-block;
     text-align: center;
     width: fit-content;
     align-self: center;
 
-    width: 45%;
     min-width: max-content;
     box-sizing: border-box;
     padding-left: clamp(12px, 2vw, 30px);
@@ -139,11 +134,10 @@ h3 {
 
 .computer-link {
     color: black;
-    font-family: "GuberaMonoDemoRegular"e;
+    font-family: "GuberaMonoDemoRegular";
     font-size: clamp(1.5rem, 2.5vw, 2.5rem);
     margin-top: 25px;
     margin-bottom: 40px;
-    border: 0px;
     display: block;
     text-align: center;
 }
@@ -156,10 +150,7 @@ h3 {
 }
 
 #projects article {
-    text-align: left;
-    min-width: 0;
     flex: 1 1 0;
-    overflow-wrap: break-word;
 }
 
 .project-link {
@@ -172,6 +163,10 @@ h3 {
     font-weight: 600;
 }
 
+.project-link:hover {
+    font-weight: 900;
+}
+
 .project-link-dark-mode {
     color: white;
 }
@@ -179,6 +174,8 @@ h3 {
 .project-link-dark-mode:hover {
     color: black;
 }
+
+
 
 .project-image {
     display: block;
@@ -228,15 +225,6 @@ h3 {
 
 @media (min-width: 600px)
 {
-    main {
-        grid-template-columns: minmax(0, 1fr);
-    }
-
-    .navbar-list {
-        flex-direction: row;
-        justify-content: center;
-    }
-
     .projects-list {
         flex-direction: row;
     }
@@ -250,7 +238,6 @@ h3 {
 
 @media (min-width: 1000px){
     .picture_of_nic {
-        width: 20vw;
         height: 30vh;
     }
 }
@@ -260,10 +247,6 @@ h3 {
         width: 20vw;
         height: 40vh;
         object-fit: cover;
-    }
-
-    main, .picture_of_nic {
-        border-width: 0px;
     }
 
 }

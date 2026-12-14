@@ -58,7 +58,7 @@ main {
 
 .spartan-touchdown-image {
     display: block;
-    max-width: 40%;
+    max-width: 60%;
     height: auto;
     margin-bottom: 20px;
     margin-left: auto;
@@ -75,15 +75,21 @@ main {
 
 @media (min-width: 600px)
 {
+    .spartan-touchdown-image {
+        max-width: 65%;
+    }
 
 
 }
 
 @media (min-width: 1000px){
-
+    .spartan-touchdown-image {
+        max-width: 70%;
+    }
 }
 
 @media (min-width: 1400px){
-
-
+    .spartan-touchdown-image {
+        max-width: 75%;
+    }
 }

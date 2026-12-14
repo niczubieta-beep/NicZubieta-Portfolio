@@ -1,3 +1,14 @@
+:root {
+    --msu-gown-green: #348E6D;
+    --beige: #FFFFE8;
+    --gunmetal: #343E3D;
+    --dusty-mauve: #93748A;
+    --baby-blue-ice: #A3BCF9;
+    --ivory: #F2F5EA;
+    --lavender: #D8D8F6;
+    --amethyst: #B18FCF;
+}
+
 .navbar {
     background-color: var(--msu-gown-green);
     min-width: 100%;
